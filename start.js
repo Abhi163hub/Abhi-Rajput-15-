@@ -1,4 +1,4 @@
-/**
++**
  * Start script for local development
  * This script starts the bot and logs the preview URL
  */
